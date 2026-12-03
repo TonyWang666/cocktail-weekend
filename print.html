@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>调酒速查表</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 210mm; height: 297mm;
+    padding: 11mm 12mm 8mm;
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  header { text-align: center; margin-bottom: 5mm; }
+  header h1 { font-size: 20pt; letter-spacing: .1em; }
+  header p { font-size: 9pt; color: #8a6a2f; letter-spacing: .3em; margin-top: 1.5mm; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+  }
+  .card {
+    border: 1px solid #d8c9a3;
+    border-radius: 2.5mm;
+    padding: 3.5mm 4mm;
+    page-break-inside: avoid;
+  }
+  .card h2 { font-size: 12.5pt; display: inline; }
+  .card .en { font-size: 8pt; color: #8a6a2f; letter-spacing: .15em; margin-left: 2mm; }
+  .card .base {
+    float: right; font-size: 8.5pt; color: #fff; background: #8a6a2f;
+    padding: 0.8mm 2.5mm; border-radius: 999px;
+  }
+  table { width: 100%; border-collapse: collapse; margin-top: 2.5mm; }
+  td {
+    font-size: 9.5pt; padding: 1mm 0;
+    border-bottom: 0.5px dashed #e3d9c2; vertical-align: top;
+  }
+  td.amt { width: 17mm; text-align: right; font-weight: 700; color: #8a6a2f; padding-left: 2mm; }
+  tr:last-child td { border-bottom: none; }
+  .step { font-size: 9.5pt; margin-top: 2mm; line-height: 1.55; }
+  .step b { color: #8a6a2f; }
+  .mock { font-size: 8.5pt; color: #666; margin-top: 1.5mm; }
+  .mock b { color: #8a6a2f; }
+  footer {
+    margin-top: 5mm; padding-top: 3mm;
+    border-top: 1px solid #d8c9a3;
+    font-size: 8.5pt; color: #444; line-height: 1.7;
+  }
+  footer b { color: #8a6a2f; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>调酒速查表</h1>
+  <p>姜紫萱 & 周末千 生日晚宴 · 调酒师 托尼</p>
+</header>
+
+<div class="grid">
+
+  <div class="card">
+    <span class="base">波本</span>
+    <h2>威士忌酸</h2><span class="en">WHISKEY SOUR</span>
+    <table>
+      <tr><td>波本威士忌</td><td class="amt">60ml</td></tr>
+      <tr><td>鲜柠檬汁</td><td class="amt">30ml</td></tr>
+      <tr><td>糖浆</td><td class="amt">20ml</td></tr>
+    </table>
+    <p class="step"><b>摇：</b>全部入壶加冰，用力摇 15 秒，滤入古典杯（杯里可放一颗大冰）。</p>
+    <p class="mock"><b>无酒精：</b>去掉波本，柠檬汁 20ml + 糖浆 15ml + 苏打水补满。</p>
+  </div>
+
+  <div class="card">
+    <span class="base">波本</span>
+    <h2>古典</h2><span class="en">OLD FASHIONED</span>
+    <table>
+      <tr><td>波本威士忌</td><td class="amt">60ml</td></tr>
+      <tr><td>方糖</td><td class="amt">1 块</td></tr>
+      <tr><td>苦精</td><td class="amt">2-3 滴</td></tr>
+      <tr><td>橙皮</td><td class="amt">1 片</td></tr>
+    </table>
+    <p class="step"><b>搅：</b>方糖 + 苦精 + 少许水在杯中捣化，加大冰块和波本，搅 20 秒，橙皮拧油挂杯边。</p>
+    <p class="mock"><b>无酒精：</b>不建议做，直接请对方喝纯饮软饮。</p>
+  </div>
+
+  <div class="card">
+    <span class="base">白朗姆</span>
+    <h2>莫吉托</h2><span class="en">MOJITO</span>
+    <table>
+      <tr><td>白朗姆</td><td class="amt">50ml</td></tr>
+      <tr><td>青柠（切块）</td><td class="amt">半个</td></tr>
+      <tr><td>新鲜薄荷</td><td class="amt">8-10 片</td></tr>
+      <tr><td>糖浆</td><td class="amt">20ml</td></tr>
+      <tr><td>苏打水</td><td class="amt">补满</td></tr>
+    </table>
+    <p class="step"><b>捣：</b>青柠 + 薄荷 + 糖浆入杯轻捣出香（别捣太碎），加碎冰和朗姆，苏打水补满，轻搅两下。</p>
+    <p class="mock"><b>无酒精：</b>去掉朗姆就是 Virgin Mojito，做法完全一样。</p>
+  </div>
+
+  <div class="card">
+    <span class="base">白朗姆</span>
+    <h2>得其利</h2><span class="en">DAIQUIRI</span>
+    <table>
+      <tr><td>白朗姆</td><td class="amt">60ml</td></tr>
+      <tr><td>鲜青柠汁</td><td class="amt">30ml</td></tr>
+      <tr><td>糖浆</td><td class="amt">15ml</td></tr>
+    </table>
+    <p class="step"><b>摇：</b>全部入壶加冰摇 15 秒，滤入冰镇高脚杯，青柠片挂杯。</p>
+    <p class="mock"><b>无酒精：</b>去掉朗姆，青柠汁 20ml + 糖浆 15ml + 苏打水补满，摇或直调均可。</p>
+  </div>
+
+  <div class="card">
+    <span class="base">龙舌兰</span>
+    <h2>玛格丽特</h2><span class="en">MARGARITA</span>
+    <table>
+      <tr><td>银龙舌兰</td><td class="amt">50ml</td></tr>
+      <tr><td>君度橙酒</td><td class="amt">25ml</td></tr>
+      <tr><td>鲜青柠汁</td><td class="amt">25ml</td></tr>
+      <tr><td>粗盐（盐边）</td><td class="amt">适量</td></tr>
+    </table>
+    <p class="step"><b>摇：</b>先用青柠擦杯口蘸盐边。酒液加冰摇 15 秒，滤入杯中（别把盐冲掉）。</p>
+    <p class="mock"><b>无酒精：</b>去掉龙舌兰和君度，青柠汁 25ml + 糖浆 15ml + 苏打水补满，盐边保留。</p>
+  </div>
+
+  <div class="card">
+    <span class="base">龙舌兰</span>
+    <h2>龙舌兰日出</h2><span class="en">TEQUILA SUNRISE</span>
+    <table>
+      <tr><td>银龙舌兰</td><td class="amt">45ml</td></tr>
+      <tr><td>橙汁</td><td class="amt">90ml</td></tr>
+      <tr><td>红石榴糖浆</td><td class="amt">15ml</td></tr>
+    </table>
+    <p class="step"><b>直调：</b>杯中加冰，倒龙舌兰和橙汁搅一下，红石榴糖浆沿杯壁缓缓倒入自然沉底，<b>别再搅</b>，渐层就出来了。</p>
+    <p class="mock"><b>无酒精：</b>去掉龙舌兰就是纯果汁日出，渐层做法不变。</p>
+  </div>
+
+</div>
+
+<footer>
+  <b>自制糖浆：</b>白砂糖 : 水 = 1 : 1，小火煮化放凉装瓶。　<b>摇壶口诀：</b>冰块加到八分满，盖紧，摇到壶壁挂白霜（约 15 秒）。　<b>滤酒：</b>壶盖开缝或用滤冰器，把酒倒进杯子，冰留在壶里。　<b>纯饮：</b>波本 / 白朗姆 / 银龙舌兰，杯中放一颗大冰，倒 45ml，完事。　<b>冰不够就去买，冰是调酒的一半。</b>
+</footer>
+
+</body>
+</html>
